@@ -1,0 +1,9 @@
+{
+  "items": [
+    {"kind": "tts", "text": "Welcome to the local audio suite.", "output": "tts_welcome.wav", "seed": 42},
+    {"kind": "music", "prompt": "calm lofi background pad for a tutorial video", "output": "music_loop.wav", "seed": 42, "duration_sec": 20},
+    {"kind": "sfx", "prompt": "gentle rain on a window", "output": "sfx_rain.wav", "seed": 42, "duration_sec": 3},
+    {"kind": "sfx", "prompt": "soft doorbell chime", "output": "sfx_doorbell.wav", "seed": 42, "duration_sec": 2},
+    {"kind": "sfx", "prompt": "smooth whoosh transition", "output": "sfx_whoosh.wav", "seed": 42, "duration_sec": 1.5}
+  ]
+}

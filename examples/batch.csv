@@ -1,0 +1,4 @@
+kind,text,output,seed,duration_sec
+tts,"Hello from the local audio suite.",tts_hello.wav,42,
+music,upbeat energetic background loop,music_upbeat.wav,7,16
+sfx,distant thunder rumble,sfx_thunder.wav,7,3
